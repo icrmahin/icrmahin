@@ -1,69 +1,55 @@
 <div align="center">
 
-<h1>Hey, There Mahin</h1>
+# A. Mahin
 
-<h4>Resilience · Adaptability · Autonomy</h4>
+**Independent Product Builder**
+
+*Product thinking · Interface design · Software engineering*
+
+[![Email](https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white)](mailto:icrmahin@gmail.com)
+[![X](https://img.shields.io/badge/X-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/icrmahin)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white)](https://icrmahin.vercel.app)
+
 </div>
 
-> I'm a Product Engineer focused on designing, building, and shipping digital products.
+---
 
-<img src="https://icons-samuel.netlify.app/coffee.png" width="20" style="vertical-align: middle; image-rendering: pixelated;"> Currently working at **Currently Working on SIFAPHARMA**
+I'm Mahin, a product builder from Bangladesh. I enjoy understanding how things work, turning ideas into useful software, and paying attention to the details that make a product feel clear.
 
-<img src="https://icons-samuel.netlify.app/diamond_sword_minecraft.png" width="20" style="vertical-align: middle; image-rendering: pixelated;"> Learning **AI Engineering**
+My background is in UI/UX design and product thinking. I'm growing my engineering skills by working on real projects, learning through implementation, and staying curious about the systems behind the interface.
 
-<img src="https://icons-samuel.netlify.app/console_control.png" width="20" style="vertical-align: middle; image-rendering: pixelated;"> In my free time **I love to play PUBG in my free time.**
+I don't have everything figured out. That's part of the process.
 
-<p align="center">
-  <br />
-  <strong>My Stack & Tools</strong>
-  <br /><br />
-  <img src="https://icons-samuel.netlify.app/linux.png" alt="Linux" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/javascript.png" alt="JavaScript" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/typescript.png" alt="TypeScript" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/python.png" alt="Python" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/rust.png" alt="Rust" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/bashscript.png" alt="Bash Script" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/html5.png" alt="HTML5" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/css3.png" alt="CSS3" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/tailwindcss.png" alt="TailwindCSS" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/nodejs.png" alt="Node.js" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/nextjs.png" alt="Next.js" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/react.png" alt="React" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/supabase.webp" alt="Supabase" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/sqlite.png" alt="SQLite" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/vercel.png" alt="Vercel" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/netlify.png" alt="Netlify" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/cloudflare.png" alt="Cloudflare" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/visualstudiocode.png" alt="VS Code" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/git.png" alt="Git" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/github.png" alt="GitHub" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/gitbash.png" alt="Git Bash" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/vite.png" alt="Vite" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/figma.png" alt="Figma" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/docker.png" alt="Docker" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/claudecode.png" alt="Claude Code" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/opencode.webp" alt="OpenCode" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/openia.png" alt="OpenAI" width="50" style="image-rendering: pixelated; margin: 5px;" />
-  <img src="https://icons-samuel.netlify.app/kilocode.png" alt="KiloCode" width="50" style="image-rendering: pixelated; margin: 5px;" />
-</p>
+### What I'm working on
 
-<p align="center">
-  <br />
-  <strong>Contact me</strong>
-  <br /><br />
-  <a href="icrmahin.vercel.app"><img src="https://icons-samuel.netlify.app/web.png" width="35" style="image-rendering: pixelated; margin: 5px;"></a>
-  <a href="https://github.com/icrmahin"><img src="https://icons-samuel.netlify.app/github.png" width="35" style="image-rendering: pixelated; margin: 5px;"></a>
-  <a href="https://instagram.com/icrmahin"><img src="https://icons-samuel.netlify.app/instagram.png" width="35" style="image-rendering: pixelated; margin: 5px;"></a>
-  <a href="https://x.com/icrmahin"><img src="https://icons-samuel.netlify.app/x.png" width="35" style="image-rendering: pixelated; margin: 5px;"></a>
-  <a href="https://linkedin.com/in/icrmahin"><img src="https://icons-samuel.netlify.app/linkedin.png" width="35" style="image-rendering: pixelated; margin: 5px;"></a>
-  <a href="https://facebook.com/icrmahin"><img src="https://icons-samuel.netlify.app/facebook.png" width="35" style="image-rendering: pixelated; margin: 5px;"></a>
-  <a href="https://discord.com/icrmahin"><img src="https://icons-samuel.netlify.app/discord.png" width="35" style="image-rendering: pixelated; margin: 5px;"></a>
-</p>
+- **Product design** — understanding problems, shaping workflows, and designing interfaces.
+- **Software engineering** — building web and mobile experiences, and strengthening my fundamentals.
+- **Independent projects** — learning by making useful things and improving them through use.
 
-<p align="center">
-  <br />
-  <strong>My Statistics</strong>
-  <br /><br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=icrmahin&theme=gruvbox&hide_border=true&title_color=2f81f7&icon_color=2f81f7&bg_color=0d1117" alt="Streak" height="170" />
-</p>
+### Tools I work with
 
+<div align="center">
+
+![Figma](https://img.shields.io/badge/Figma-111111?style=flat-square&logo=figma&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-111111?style=flat-square&logo=react&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-111111?style=flat-square&logo=expo&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-111111?style=flat-square&logo=supabase&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white)
+
+</div>
+
+**Currently learning:** Dart, Flutter, and deeper software engineering fundamentals.
+
+### Find me
+
+- [GitHub](https://github.com/icrmahin)
+- [X](https://x.com/icrmahin)
+- [Email](mailto:icrmahin@gmail.com)
+
+---
+
+<sub>Resilience · Adaptability · Autonomy</sub>
